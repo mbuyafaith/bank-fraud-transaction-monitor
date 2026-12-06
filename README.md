@@ -32,12 +32,6 @@ This project checks every transaction against **5 fraud rules**:
 - Shows total Deposits vs Withdrawals
 - Helps manager see which branch has most risk
 
-## Files in This Repo
-- **transactions.csv** — Bank transactions dataset (12 transactions, 6 customers, 3 branches)
-- **fraud_check.py** — Main Python script with 5 fraud rules
-- **fraud-alerts.xlsx** — Auto-generated report for the Fraud Manager (created after running)
-- **all-transactions.xlsx** — Full transaction list for audit
-
 ## Sample Output
 Total Transactions Checked: 12
 Total Money Moved: KSh 1,195,000RULE 1: HIGH VALUE > 100,000
