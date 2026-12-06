@@ -1,0 +1,13 @@
+Date,Account,Customer,Type,Amount,Branch,Channel
+2025-12-01,ACC1001,Faith Mbuya,Deposit,50000,Nairobi,Branch
+2025-12-01,ACC1002,John Kamau,Withdrawal,120000,Mombasa,ATM
+2025-12-01,ACC1003,Mary Wanjiru,Withdrawal,95000,Nairobi,Mobile
+2025-12-02,ACC1002,John Kamau,Withdrawal,150000,Mombasa,ATM
+2025-12-02,ACC1002,John Kamau,Withdrawal,110000,Mombasa,ATM
+2025-12-02,ACC1004,Peter Omondi,Deposit,200000,Kisumu,Branch
+2025-12-03,ACC1001,Faith Mbuya,Withdrawal,20000,Nairobi,Mobile
+2025-12-03,ACC1005,Grace Achieng,Withdrawal,180000,Nairobi,ATM
+2025-12-03,ACC1005,Grace Achieng,Withdrawal,90000,Nairobi,ATM
+2025-12-04,ACC1006,David Otieno,Withdrawal,250000,Nairobi,Online
+2025-12-04,ACC1003,Mary Wanjiru,Deposit,30000,Nairobi,Mobile
+2025-12-04,ACC1002,John Kamau,Deposit,5000,Mombasa,Mobile
